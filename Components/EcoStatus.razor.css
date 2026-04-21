@@ -1,0 +1,95 @@
+.eco-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    min-width: 180px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    transition: border-color 0.3s;
+}
+
+.eco-card.progresso {
+    border-color: #f39c12;
+}
+
+.eco-card.meta-atingida {
+    border-color: #27ae60;
+}
+
+.eco-card h3 {
+    font-size: 1rem;
+    margin: 0 0 0.3rem;
+    font-weight: 600;
+}
+
+.eco-card p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.badge-total {
+    display: inline-block;
+    padding: 0.2rem 0.7rem;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    width: fit-content;
+}
+
+.badge-normal {
+    background: #fef9e7;
+    color: #b7770d;
+}
+
+.badge-progresso {
+    background: #f39c12;
+    color: #fff;
+}
+
+.badge-meta {
+    background: #27ae60;
+    color: #fff;
+}
+
+.progress-bar-container {
+    background: #e0e0e0;
+    border-radius: 10px;
+    height: 8px;
+    width: 100%;
+    margin: 0.4rem 0;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f39c12, #27ae60);
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.btn-registrar {
+    background: transparent;
+    border: 1.5px solid #27ae60;
+    color: #27ae60;
+    border-radius: 6px;
+    padding: 0.4rem 0.8rem;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s, color 0.2s;
+    width: 100%;
+}
+
+.btn-registrar:hover {
+    background: #27ae60;
+    color: #fff;
+}
+
+.conquista {
+    color: #1e8449;
+    font-weight: 600;
+    font-size: 0.88rem;
+    margin-top: 0.3rem;
+}

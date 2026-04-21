@@ -1,0 +1,33 @@
+@rendermode InteractiveServer
+
+<div class="eco-card @(Total >= 100 ? "meta-atingida" : Total >= 50 ? "progresso" : "")">
+    <h3>@NomeAcao</h3>
+    <p>Pontos por ação: <strong>@PesoAcao</strong></p>
+    <p>Total acumulado:</p>
+    <span class="badge-total @(Total >= 100 ? "badge-meta" : Total >= 50 ? "badge-progresso" : "badge-normal")">
+        @Total
+    </span>
+
+    <div class="progress-bar-container">
+        <div class="progress-bar-fill" style="width: @Math.Min(Total, 100)%"></div>
+    </div>
+
+    <button class="btn-registrar" @onclick="Registrar">Registrar Atividade</button>
+
+    @if (Total >= 100)
+    {
+        <p class="conquista">🌱 Parabéns! Você fez a DIFERENÇA, o Planeta AGRADECE!</p>
+    }
+</div>
+
+@code {
+    [Parameter] public string NomeAcao { get; set; } = "Ação";
+    [Parameter] public int PesoAcao { get; set; } = 1;
+
+    private int Total = 0;
+
+    private void Registrar()
+    {
+        Total += PesoAcao;
+    }
+}
